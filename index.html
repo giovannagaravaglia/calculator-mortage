@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Mortgage repayment calculator</title>
+
+
+</head>
+<body>
+
+  <div class="container-full">
+    <div class="container-calculator">
+
+      <div class="calculator-top">
+        <h1 class="calculator-top__title">Mortage Calculator</h1>
+        <p class="calculator-top__clear">Clear All</p>
+      </div>
+
+      <form action="">
+
+      <div class="calculator-amount container-inputs">
+        <label for="amount" class="calculator-amount__title subtitle">Mortage Amount</label>
+
+        <div class="calculator-amount__containerInput inputSimbol">
+          <p class="amount-containerInput__simbol simbol">£</p>
+          <input class="inputNumber input" type="number" id="amount" required>
+        </div>
+        <p class="calculator-amount__reminder reminder">This field is required</p>
+
+
+      </div>
+
+      <div class="calculator-termAndInterest">
+
+      <div class="calculator-term container-inputs">
+        <label for="mortageTerm" class="calculator-term__title  subtitle">Mortage Term</label>
+
+        <div class="calculator-term__containerInput inputSimbol">
+          <input class="inputNumber input" type="number" id="mortageTerm" required>
+          <p class="term-containerInput__simbol simbol">years</p>
+        </div>
+        <p class="calculator-amount__reminder reminder">This field is required</p>
+
+
+      </div>
+      <div class="calculator-interest container-inputs">
+        <label for="interest" class="calculator-interest__title  subtitle">Interest Rate</label>
+
+        <div class="calculator-interest__containerInput inputSimbol">
+          <input class="inputNumber input" type="number" id="interest" required>
+          <p class="interest-containerInput__simbol simbol">%</p>
+        </div>
+        <p class="calculator-interest__reminder reminder">This field is required</p>
+
+
+      </div>
+
+      </div>
+
+      <div class="calculator-mortageType">
+
+        <label for="mortageType" class="subtitle">Mortage Type</label>
+
+        <div class="calculator-mortageType__option mortageType-margin">
+          <label class="mortageType-label"><input class="mortageType-input input" name="mortageType" value="repayment" type="radio" required>
+          Repayment</label>
+        </div>
+
+        <div class="calculator-mortageType__option">
+          <label class="mortageType-label"> <input class="mortageType-input input" name="mortageType" value="interestOnly" type="radio" required>
+          Interest Only</label>
+        </div>
+
+        <p class="calculator-amount__reminder reminder2">This field is required</p>
+
+      </div>
+
+      <div class="calculator-btnSubmit">
+        <img src="./assets/images/icon-calculator.svg" alt="">
+        
+        <a class="btn" style="cursor: pointer;">Calculate Repayments</button>
+      </div>
+
+      </form>
+
+    </div>
+
+    <div class="container-results">
+      <div class="results-empty">
+        <img src="./assets/images/illustration-empty.svg" alt="empty">
+
+        <p class="results-empty__title">Results shown here</p>
+        <p class="results-empty__subtitle">Complete the form and click “calculate repayments” to see what your monthly repayments would be.</p>
+      </div>
+
+      <div class="results-start">
+        <div class="results-start__top">
+          <div class="start-top__texts">
+            <p class="top-texts__title">Your results</p>
+            <p class="top-texts__subtitle">Your results are shown below based on the information you provided.To adjust the results, edit the form and click “calculate repayments” again.</p>
+          </div>
+
+          <div class="results-start__bottom">
+            <div class="start-bottom__top">
+              <p class="bottom-top__title">Your monthly repayments</p>
+              <p class="bottom-top__number"></p>
+            </div>
+
+            <hr>
+
+
+            <div class="start-bottom__bottom">
+              <p class="bottom-bottom__title">Total you'll repay over the term</p>
+
+              <p class="bottom-bottom__number"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  
+
+  
+
+  
+
+  <!-- Completed results end -->
+  
+ <script src="script.js"></script>
+</body>
+</html>
